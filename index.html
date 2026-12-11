@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My baby girl ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #240016, #69002e, #a83258);
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.small {
+    color: #ffb6c9;
+    letter-spacing: 5px;
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(40px, 9vw, 75px);
+    margin-bottom: 20px;
+    font-weight: normal;
+    animation: appear 2s ease;
+}
+
+h1 span {
+    color: #ff9bb9;
+}
+
+.subtitle {
+    font-size: 17px;
+    color: #ffdce6;
+    line-height: 1.8;
+    max-width: 450px;
+    margin-bottom: 35px;
+}
+
+button {
+    background: #ff8eae;
+    border: none;
+    padding: 16px 35px;
+    border-radius: 50px;
+    color: #48001f;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.4s;
+    font-weight: bold;
+    box-shadow: 0 0 25px #ff8eae55;
+}
+
+button:hover {
+    transform: scale(1.08);
+    background: white;
+}
+
+.heart {
+    font-size: 55px;
+    margin-bottom: 25px;
+    animation: heartbeat 1.5s infinite;
+}
+
+#letter {
+    display: none;
+    max-width: 550px;
+    margin-top: 40px;
+    padding: 35px 25px;
+    background: rgba(255,255,255,0.09);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    animation: appear 1.5s ease;
+}
+
+#letter h2 {
+    color: #ffadc4;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#letter p {
+    font-size: 17px;
+    line-height: 2;
+    color: #ffe5ed;
+}
+
+.signature {
+    margin-top: 30px;
+    font-size: 24px;
+    color: #ffadc4;
+    font-style: italic;
+}
+
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    color: #ff9bb9;
+    animation: float 8s linear infinite;
+    opacity: 0.5;
+    z-index: 1;
+    pointer-events: none;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    20% { opacity: 0.6; }
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+footer {
+    margin-top: 45px;
+    color: #ffb6c9;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="heart">❤️</div>
+
+    <div class="small">A little something for someone special</div>
+
+    <h1>Hey, <span>Beautiful.</span></h1>
+
+    <p class="subtitle">
+        In a world full of billions of people,
+        somehow my heart found its favourite person.
+        And that person is you.
+    </p>
+
+    <button onclick="openHeart()">
+        Open my heart ❤️
+    </button>
+
+    <div id="letter">
+
+        <h2>My Dearest Love,</h2>
+
+        <p>
+            I don't think words will ever be enough to explain
+            how much you mean to me.
+
+            <br><br>
+
+            You make ordinary moments feel special.
+            You bring a kind of happiness into my life
+            that I never want to take for granted.
+
+            <br><br>
+
+            I love your smile, your personality,
+            your little imperfections and everything
+            that makes you who you are.
+
+            <br><br>
+
+            I don't promise that every day will be perfect,
+            but I promise to keep choosing you,
+            appreciating you and loving you.
+
+            <br><br>
+
+            If I had to choose all over again,
+            I'd still choose you.
+            Every single time.
+
+            <br><br>
+
+            You are my favourite person.
+            And I hope you never forget that.
+        </p>
+
+        <div class="signature">
+            Forever not yours fuck you. ❤️
+        </div>
+
+    </div>
+
+    <footer>
+        MADE WITH LOVE, JUST FOR YOU.
+    </footer>
+
+</div>
+
+<script>
+
+function openHeart() {
+    const letter = document.getElementById("letter");
+
+    letter.style.display = "block";
+
+    letter.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.classList.add("floating-heart");
+    heart.innerHTML = "♥";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 25) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 10000);
+}
+
+setInterval(createHeart, 500);
+
+</script>
+
+</body>
+</html>
